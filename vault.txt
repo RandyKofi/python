@@ -1,0 +1,5 @@
+Gold:300
+Silver:500
+Diamond:200
+Car:20
+Stones:1000
